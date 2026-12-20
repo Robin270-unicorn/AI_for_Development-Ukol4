@@ -1,0 +1,117 @@
+{
+  "topic": "Home composting for beginners: choosing a method and getting it right",
+  "brief": {
+    "audience": "Beginners with a small garden or an apartment balcony who have never composted",
+    "tone": "friendly, practical, plain English",
+    "target_words": [
+      700,
+      1000
+    ]
+  },
+  "thread_id": "d80e7827-9c3c-456a-94a7-7d0d47ccea16",
+  "langsmith_run_ids": [
+    "4b0395ab-c88b-4d33-afff-dff2427fca1c",
+    "f5d996a1-7ff2-47c1-a725-2eeb9b69ae4b",
+    "ec1e4026-ba06-46f5-bd90-0a6e3aa91539"
+  ],
+  "langsmith_urls": [
+    "https://aws.smith.langchain.com/o/8c95a604-9a57-4f20-924d-4cd14c5c0a99/projects/p/bf91bb38-fc5d-4c0e-afca-4270061719bf/trace/4b0395ab-c88b-4d33-afff-dff2427fca1c/run/4b0395ab-c88b-4d33-afff-dff2427fca1c",
+    "https://aws.smith.langchain.com/o/8c95a604-9a57-4f20-924d-4cd14c5c0a99/projects/p/bf91bb38-fc5d-4c0e-afca-4270061719bf/trace/f5d996a1-7ff2-47c1-a725-2eeb9b69ae4b/run/f5d996a1-7ff2-47c1-a725-2eeb9b69ae4b",
+    "https://aws.smith.langchain.com/o/8c95a604-9a57-4f20-924d-4cd14c5c0a99/projects/p/bf91bb38-fc5d-4c0e-afca-4270061719bf/trace/ec1e4026-ba06-46f5-bd90-0a6e3aa91539/run/ec1e4026-ba06-46f5-bd90-0a6e3aa91539"
+  ],
+  "models": {
+    "researcher": "qwen2.5:3b",
+    "outliner": "qwen2.5:7b",
+    "writer": "qwen2.5:7b",
+    "fact_checker": "qwen2.5:7b",
+    "editor": "qwen2.5:7b",
+    "seo": "qwen2.5:3b"
+  },
+  "embed_model": "nomic-embed-text",
+  "max_revisions": 2,
+  "inject_unsupported": true,
+  "status": "published",
+  "output_path": "output\\home-composting-basics-choosing-method.md",
+  "timeline": [
+    {
+      "t_s": 9.1,
+      "node": "researcher",
+      "summary": "10 sources from 6 queries"
+    },
+    {
+      "t_s": 137.9,
+      "node": "outliner",
+      "summary": "6 sections: Why Start Composting at Home? | Understanding the Basics of Composting | Choosing Between Cold and Hot Composting | What to Compost and What to Leave Out | Troubleshooting Common Issues | Using Your Compost"
+    },
+    {
+      "t_s": 300.5,
+      "node": "writer",
+      "summary": "revision 0, 855 words"
+    },
+    {
+      "t_s": 632.4,
+      "node": "fact_checker",
+      "summary": "32 flag(s) {\"supported\": 21, \"unsupported\": 24, \"not_a_claim\": 6, \"unchecked\": 1}"
+    },
+    {
+      "t_s": 842.1,
+      "node": "writer",
+      "summary": "revision 1, 821 words"
+    },
+    {
+      "t_s": 1161.4,
+      "node": "fact_checker",
+      "summary": "19 flag(s) {\"supported\": 35, \"unsupported\": 12, \"not_a_claim\": 3, \"unchecked\": 0}"
+    },
+    {
+      "t_s": 1298.5,
+      "node": "writer",
+      "summary": "revision 2, 888 words"
+    },
+    {
+      "t_s": 1639.5,
+      "node": "fact_checker",
+      "summary": "11 flag(s) {\"supported\": 33, \"unsupported\": 10, \"not_a_claim\": 11, \"unchecked\": 0}"
+    },
+    {
+      "t_s": 1639.5,
+      "node": "drop_unsupported",
+      "summary": "removed 10 sentence(s)"
+    },
+    {
+      "t_s": 1786.2,
+      "node": "editor",
+      "summary": "679 words"
+    },
+    {
+      "t_s": 1817.0,
+      "node": "seo",
+      "summary": "'Home Composting Basics: Choosing a Method' -> home-composting-basics-choosing-method"
+    },
+    {
+      "t_s": 2141.8,
+      "node": "human_approval",
+      "summary": "rejected"
+    },
+    {
+      "t_s": 2281.5,
+      "node": "editor",
+      "summary": "641 words"
+    },
+    {
+      "t_s": 2306.5,
+      "node": "seo",
+      "summary": "'Home Composting Basics: Choosing a Method' -> home-composting-basics-choosing-method"
+    },
+    {
+      "t_s": 2362.2,
+      "node": "human_approval",
+      "summary": "approved"
+    },
+    {
+      "t_s": 2362.2,
+      "node": "publish",
+      "summary": "output\\home-composting-basics-choosing-method.md"
+    }
+  ]
+}

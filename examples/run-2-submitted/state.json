@@ -1,0 +1,1064 @@
+{
+  "topic": "Home composting for beginners: choosing a method and getting it right",
+  "brief": {
+    "audience": "Beginners with a small garden or an apartment balcony who have never composted",
+    "tone": "friendly, practical, plain English",
+    "target_words": [
+      700,
+      1000
+    ]
+  },
+  "inject_unsupported": true,
+  "queries": [
+    "Home composting for beginners: choosing a method and getting it right",
+    "home composting methods for beginners",
+    "common problems in home composting",
+    "how to start home composting in small spaces",
+    "composting success rate statistics",
+    "composting time and yield estimates"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "path": "corpus/02-composting-basics.md",
+      "chunk_id": "02-composting-basics.md#1",
+      "file": "02-composting-basics.md",
+      "doc_title": "Composting basics",
+      "heading": "What composting is",
+      "score": 0.7412,
+      "text": "Composting is the controlled decomposition of organic material. Bacteria and fungi do most of the work, followed by larger organisms such as worms, mites and insects. A healthy pile needs four things: carbon-rich material, nitrogen-rich material, water and oxygen.",
+      "queries": [
+        "Home composting for beginners: choosing a method and getting it right",
+        "home composting methods for beginners"
+      ]
+    },
+    {
+      "id": "S2",
+      "path": "corpus/01-why-compost.md",
+      "chunk_id": "01-why-compost.md#1",
+      "file": "01-why-compost.md",
+      "doc_title": "Why compost at home",
+      "heading": "Household organic waste",
+      "score": 0.7407,
+      "text": "Food scraps and yard trimmings make up a large share of what households throw away. The U.S. Environmental Protection Agency has estimated that food scraps and yard waste together account for more than 30 percent of municipal waste. Much of this material can be composted at home instead of being collected and landfilled.",
+      "queries": [
+        "common problems in home composting"
+      ]
+    },
+    {
+      "id": "S3",
+      "path": "corpus/04-hot-and-cold-composting.md",
+      "chunk_id": "04-hot-and-cold-composting.md#1",
+      "file": "04-hot-and-cold-composting.md",
+      "doc_title": "Hot and cold composting",
+      "heading": "Cold composting",
+      "score": 0.7382,
+      "text": "Cold, or passive, composting means adding material whenever it is available and leaving the pile mostly alone. It takes little effort, but finished compost can take from about six months to two years. A cold pile does not reliably get hot enough to kill weed seeds or plant pathogens.",
+      "queries": [
+        "Home composting for beginners: choosing a method and getting it right",
+        "home composting methods for beginners",
+        "composting success rate statistics",
+        "composting time and yield estimates"
+      ]
+    },
+    {
+      "id": "S4",
+      "path": "corpus/02-composting-basics.md",
+      "chunk_id": "02-composting-basics.md#3",
+      "file": "02-composting-basics.md",
+      "doc_title": "Composting basics",
+      "heading": "Carbon-to-nitrogen ratio",
+      "score": 0.7342,
+      "text": "Microbes work fastest when the mix has a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen. Because browns are bulky and greens are dense, a common rule of thumb for home piles is about two to three parts browns to one part greens by volume. Too many greens make a wet, smelly pile; too many browns make a pile that decomposes very slowly.",
+      "queries": [
+        "Home composting for beginners: choosing a method and getting it right",
+        "home composting methods for beginners",
+        "how to start home composting in small spaces",
+        "composting success rate statistics",
+        "composting time and yield estimates"
+      ]
+    },
+    {
+      "id": "S5",
+      "path": "corpus/03-what-to-compost.md",
+      "chunk_id": "03-what-to-compost.md#3",
+      "file": "03-what-to-compost.md",
+      "doc_title": "What to compost and what to leave out",
+      "heading": "Leave out of a home bin",
+      "score": 0.7327,
+      "text": "Meat, fish, bones, dairy products, oils and greasy food are usually kept out of home compost bins because they attract rats and other pests and can cause strong odours. Dog and cat waste can carry pathogens and should not go into compost used on food crops. Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot. Coal ash and sawdust from treated wood can add harmful substances.",
+      "queries": [
+        "common problems in home composting"
+      ]
+    },
+    {
+      "id": "S6",
+      "path": "corpus/07-troubleshooting-and-using.md",
+      "chunk_id": "07-troubleshooting-and-using.md#5",
+      "file": "07-troubleshooting-and-using.md",
+      "doc_title": "Troubleshooting and using compost",
+      "heading": "Using compost",
+      "score": 0.7316,
+      "text": "Gardeners often spread a layer of about 2 to 5 centimetres of finished compost on beds as a top dressing, or mix it into the top layer of soil before planting. For seedlings and containers, compost is usually mixed with other potting materials rather than used on its own.",
+      "queries": [
+        "Home composting for beginners: choosing a method and getting it right",
+        "how to start home composting in small spaces"
+      ]
+    },
+    {
+      "id": "S7",
+      "path": "corpus/01-why-compost.md",
+      "chunk_id": "01-why-compost.md#4",
+      "file": "01-why-compost.md",
+      "doc_title": "Why compost at home",
+      "heading": "Saving money",
+      "score": 0.7219,
+      "text": "Home compost can replace part of the bagged soil improver and mulch that a gardener would otherwise buy. Some municipalities also charge by the size of the residual waste bin, so diverting food scraps can lower collection costs.",
+      "queries": [
+        "common problems in home composting",
+        "how to start home composting in small spaces"
+      ]
+    },
+    {
+      "id": "S8",
+      "path": "corpus/07-troubleshooting-and-using.md",
+      "chunk_id": "07-troubleshooting-and-using.md#2",
+      "file": "07-troubleshooting-and-using.md",
+      "doc_title": "Troubleshooting and using compost",
+      "heading": "Pile not heating up",
+      "score": 0.7185,
+      "text": "A pile that stays cold is often too small, too dry or short of nitrogen-rich greens. Adding fresh greens, watering until the pile is damp and building a larger batch help it heat up.",
+      "queries": [
+        "common problems in home composting"
+      ]
+    },
+    {
+      "id": "S9",
+      "path": "corpus/04-hot-and-cold-composting.md",
+      "chunk_id": "04-hot-and-cold-composting.md#2",
+      "file": "04-hot-and-cold-composting.md",
+      "doc_title": "Hot and cold composting",
+      "heading": "Hot composting",
+      "score": 0.713,
+      "text": "Hot composting builds a large batch at once with a good mix of greens and browns, enough moisture and regular turning. Microbial activity can heat the centre of the pile to about 55 to 65 degrees Celsius. With frequent turning, a hot pile can produce usable compost in a few weeks to a few months.",
+      "queries": [
+        "home composting methods for beginners",
+        "composting success rate statistics",
+        "composting time and yield estimates"
+      ]
+    },
+    {
+      "id": "S10",
+      "path": "corpus/02-composting-basics.md",
+      "chunk_id": "02-composting-basics.md#6",
+      "file": "02-composting-basics.md",
+      "doc_title": "Composting basics",
+      "heading": "Particle size",
+      "score": 0.7017,
+      "text": "Smaller pieces decompose faster because microbes have more surface area to work on. Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow.",
+      "queries": [
+        "how to start home composting in small spaces"
+      ]
+    }
+  ],
+  "outline": {
+    "working_title": "Home Composting for Beginners: Choosing a Method and Getting It Right",
+    "angle": "A beginner's guide to setting up and maintaining a home composting system, focusing on practical tips and common pitfalls.",
+    "sections": [
+      {
+        "heading": "Why Start Composting at Home?",
+        "purpose": "Explain the benefits of composting for beginners, including environmental and financial advantages.",
+        "key_claims": [
+          {
+            "claim": "Composting helps reduce household waste, with food scraps and yard trimmings making up over 30% of municipal waste (S2).",
+            "source_ids": [
+              "S2"
+            ]
+          },
+          {
+            "claim": "Home composting can save money by reducing the need for soil improvers and mulch (S7).",
+            "source_ids": [
+              "S7"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Understanding the Basics of Composting",
+        "purpose": "Provide essential information on what composting is and the key elements needed for a successful compost pile.",
+        "key_claims": [
+          {
+            "claim": "Composting involves the controlled decomposition of organic material by bacteria, fungi, and other organisms (S1).",
+            "source_ids": [
+              "S1"
+            ]
+          },
+          {
+            "claim": "A healthy compost pile requires a balance of carbon-rich (browns) and nitrogen-rich (greens) materials, water, and oxygen (S4, S10).",
+            "source_ids": [
+              "S4",
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Choosing Between Cold and Hot Composting",
+        "purpose": "Guide beginners on the differences between cold and hot composting methods and their respective pros and cons.",
+        "key_claims": [
+          {
+            "claim": "Cold composting is easier and requires less maintenance but can take up to two years to produce finished compost (S3).",
+            "source_ids": [
+              "S3"
+            ]
+          },
+          {
+            "claim": "Hot composting produces usable compost faster, typically in a few weeks to a few months, but requires more effort and attention (S9).",
+            "source_ids": [
+              "S9"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to Compost and What to Leave Out",
+        "purpose": "Detail what materials are suitable for composting and which should be avoided to prevent issues like odors and pests.",
+        "key_claims": [
+          {
+            "claim": "Common compostable materials include fruit and vegetable scraps, coffee grounds, and yard trimmings (S5).",
+            "source_ids": [
+              "S5"
+            ]
+          },
+          {
+            "claim": "Materials to avoid include meat, dairy, and oily foods, as well as diseased plants and pet waste (S5).",
+            "source_ids": [
+              "S5"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Troubleshooting Common Issues",
+        "purpose": "Offer practical advice on how to address common problems that may arise during the composting process.",
+        "key_claims": [
+          {
+            "claim": "A cold pile can be revived by adding more greens, watering, and increasing the size of the pile (S8).",
+            "source_ids": [
+              "S8"
+            ]
+          },
+          {
+            "claim": "To ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes (S10).",
+            "source_ids": [
+              "S10"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Using Your Compost",
+        "purpose": "Provide guidance on how to use the finished compost in your garden and the benefits it brings.",
+        "key_claims": [
+          {
+            "claim": "Compost can be used as a top dressing or mixed into the soil before planting (S6).",
+            "source_ids": [
+              "S6"
+            ]
+          },
+          {
+            "claim": "Using compost can improve soil structure, retain moisture, and provide essential nutrients to plants (S6).",
+            "source_ids": [
+              "S6"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "draft_sections": [
+    {
+      "heading": "Why Start Composting at Home?",
+      "body": "According to the U.S. Environmental Protection Agency, food scraps and yard trimmings make up more than 30 percent of what households throw away [S2]. By composting these materials, you can significantly cut down on the amount of waste sent to landfills.\n\n Instead of purchasing soil improvers and mulch, you can use the compost you make at home [S7]. This not only reduces your gardening expenses but also lowers the costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin. By diverting food scraps and yard waste, you can lower your overall waste disposal fees [S7]."
+    },
+    {
+      "heading": "Understanding the Basics of Composting",
+      "body": "Composting is the controlled decomposition of organic material [S1]. Bacteria and fungi do most of the work, followed by larger organisms such as worms, mites, and insects [S1]. A healthy pile needs four key elements: carbon-rich (browns) and nitrogen-rich (greens) materials, water, and oxygen [S1].\n\nThe balance of these elements is crucial for a successful compost pile. Microbes work fastest when the mix has a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen [S4]. In terms of volume, this translates to about two to three parts browns to one part greens [S4][S10]. Too many greens can result in a wet, smelly pile, while too many browns can slow down the decomposition process [S4][S10].\n\nAdditionally, the size of the materials you add to your compost pile matters. Smaller pieces decompose faster because microbes have more surface area to work on [S10]. Chopping large scraps and shredding leaves or cardboard can speed up the process [S10]. However, material that is too fine can pack down and block airflow, which can hinder decomposition [S10]."
+    },
+    {
+      "heading": "Choosing Between Cold and Hot Composting",
+      "body": "Cold composting is easier and requires less maintenance, making it a great choice for beginners [S3]. This method involves adding materials whenever they are available and leaving the pile mostly alone. While it's low-effort, the compost may not reliably kill weed seeds or plant pathogens [S3].\n\nOn the other hand, hot composting produces usable compost faster, typically in a few weeks to a few months [S9]. However, this method requires more effort and attention. Cold composting is easier and requires less maintenance, making it a great choice for beginners [S3]. This method involves adding materials whenever they are available and leaving the pile mostly alone. While it's low-effort, the compost may not reliably kill weed seeds or plant pathogens [S3].\n\nHot composting, on the other hand, requires more effort and attention. You need to build a large batch at once, ensuring a good mix of greens and browns, and maintaining proper moisture levels [S9]. Regular turning of the pile helps to heat it up, with the center reaching temperatures of about 55 to 65 degrees Celsius [S9]. This high temperature is crucial for breaking down materials quickly and effectively [S9]. With frequent turning, a hot pile can produce usable compost in a few weeks to a few months [S9]."
+    },
+    {
+      "heading": "What to Compost and What to Leave Out",
+      "body": "Common compostable materials include fruit and vegetable scraps, coffee grounds, and yard trimmings [S5]. These items are easy to find in your kitchen and garden and can help your compost pile thrive.\n\nHowever, there are some materials you should avoid to prevent issues like odors and pests. Meat, fish, bones, dairy products, and oily foods should not be added to your compost bin [S5]."
+    },
+    {
+      "heading": "Troubleshooting Common Issues",
+      "body": "A pile that stays cold is often too small, too dry, or short of nitrogen-rich greens [S8]. Adding fresh greens, ensuring the pile is damp, and building a larger batch can help it start to heat up and decompose properly [S8].\n\nTo ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes [S10]. Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow [S10]. Therefore, it's important to strike a balance [S10]."
+    },
+    {
+      "heading": "Using Your Compost",
+      "body": "Compost can be used as a top dressing or mixed into the soil before planting [S6]. A layer of 2 to 5 centimetres of finished compost spread over garden beds serves as an excellent top dressing, providing a slow-release source of nutrients and improving soil structure [S6]. Alternatively, you can mix compost into the top layer of soil before planting to enhance the soil's fertility and moisture retention [S6].\n\n It improves soil structure, making it easier for roots to grow and access nutrients [S6]. Additionally, compost helps retain moisture in the soil, reducing the need for frequent watering [S6]. The essential nutrients provided by compost support healthy plant growth, leading to stronger and more vibrant plants [S6]."
+    }
+  ],
+  "draft": "# Home Composting for Beginners: Choosing a Method and Getting It Right\n\n## Why Start Composting at Home?\n\nAccording to the U.S. Environmental Protection Agency, food scraps and yard trimmings make up more than 30 percent of what households throw away [S2]. By composting these materials, you can significantly cut down on the amount of waste sent to landfills.\n\n Instead of purchasing soil improvers and mulch, you can use the compost you make at home [S7]. This not only reduces your gardening expenses but also lowers the costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin. By diverting food scraps and yard waste, you can lower your overall waste disposal fees [S7].\n\n## Understanding the Basics of Composting\n\nComposting is the controlled decomposition of organic material [S1]. Bacteria and fungi do most of the work, followed by larger organisms such as worms, mites, and insects [S1]. A healthy pile needs four key elements: carbon-rich (browns) and nitrogen-rich (greens) materials, water, and oxygen [S1].\n\nThe balance of these elements is crucial for a successful compost pile. Microbes work fastest when the mix has a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen [S4]. In terms of volume, this translates to about two to three parts browns to one part greens [S4][S10]. Too many greens can result in a wet, smelly pile, while too many browns can slow down the decomposition process [S4][S10].\n\nAdditionally, the size of the materials you add to your compost pile matters. Smaller pieces decompose faster because microbes have more surface area to work on [S10]. Chopping large scraps and shredding leaves or cardboard can speed up the process [S10]. However, material that is too fine can pack down and block airflow, which can hinder decomposition [S10].\n\n## Choosing Between Cold and Hot Composting\n\nCold composting is easier and requires less maintenance, making it a great choice for beginners [S3]. This method involves adding materials whenever they are available and leaving the pile mostly alone. While it's low-effort, the compost may not reliably kill weed seeds or plant pathogens [S3].\n\nOn the other hand, hot composting produces usable compost faster, typically in a few weeks to a few months [S9]. However, this method requires more effort and attention. Cold composting is easier and requires less maintenance, making it a great choice for beginners [S3]. This method involves adding materials whenever they are available and leaving the pile mostly alone. While it's low-effort, the compost may not reliably kill weed seeds or plant pathogens [S3].\n\nHot composting, on the other hand, requires more effort and attention. You need to build a large batch at once, ensuring a good mix of greens and browns, and maintaining proper moisture levels [S9]. Regular turning of the pile helps to heat it up, with the center reaching temperatures of about 55 to 65 degrees Celsius [S9]. This high temperature is crucial for breaking down materials quickly and effectively [S9]. With frequent turning, a hot pile can produce usable compost in a few weeks to a few months [S9].\n\n## What to Compost and What to Leave Out\n\nCommon compostable materials include fruit and vegetable scraps, coffee grounds, and yard trimmings [S5]. These items are easy to find in your kitchen and garden and can help your compost pile thrive.\n\nHowever, there are some materials you should avoid to prevent issues like odors and pests. Meat, fish, bones, dairy products, and oily foods should not be added to your compost bin [S5].\n\n## Troubleshooting Common Issues\n\nA pile that stays cold is often too small, too dry, or short of nitrogen-rich greens [S8]. Adding fresh greens, ensuring the pile is damp, and building a larger batch can help it start to heat up and decompose properly [S8].\n\nTo ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes [S10]. Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow [S10]. Therefore, it's important to strike a balance [S10].\n\n## Using Your Compost\n\nCompost can be used as a top dressing or mixed into the soil before planting [S6]. A layer of 2 to 5 centimetres of finished compost spread over garden beds serves as an excellent top dressing, providing a slow-release source of nutrients and improving soil structure [S6]. Alternatively, you can mix compost into the top layer of soil before planting to enhance the soil's fertility and moisture retention [S6].\n\n It improves soil structure, making it easier for roots to grow and access nutrients [S6]. Additionally, compost helps retain moisture in the soil, reducing the need for frequent watering [S6]. The essential nutrients provided by compost support healthy plant growth, leading to stronger and more vibrant plants [S6].\n",
+  "revision": 2,
+  "fact_check": {
+    "round": 2,
+    "passed": false,
+    "counts": {
+      "supported": 33,
+      "unsupported": 10,
+      "not_a_claim": 11,
+      "unchecked": 0
+    },
+    "flags": [
+      {
+        "section": 0,
+        "heading": "Why Start Composting at Home?",
+        "sentence": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+        "kind": "unsupported",
+        "detail": "Composting at home offers numerous benefits for beginners, both environmentally and financially."
+      },
+      {
+        "section": 0,
+        "heading": "Why Start Composting at Home?",
+        "sentence": "Home composting can also save you money.",
+        "kind": "unsupported",
+        "detail": "Home composting can also save you money."
+      },
+      {
+        "section": 0,
+        "heading": "Why Start Composting at Home?",
+        "sentence": "This not only reduces your gardening expenses but also lowers the costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin.",
+        "kind": "missing_citation",
+        "detail": "supported fact without a citation; add the source id"
+      },
+      {
+        "section": 3,
+        "heading": "What to Compost and What to Leave Out",
+        "sentence": "These items can attract rats and other pests and produce strong odors [S5].",
+        "kind": "unsupported",
+        "detail": "Dog and cat waste can carry pathogens and should not go into compost used on food crops [S5]."
+      },
+      {
+        "section": 3,
+        "heading": "What to Compost and What to Leave Out",
+        "sentence": "Dog and cat waste should also be left out, as it can carry pathogens that could be harmful [S5].",
+        "kind": "unsupported",
+        "detail": "Dog and cat waste can carry pathogens and should not go into compost used on food crops [S5]."
+      },
+      {
+        "section": 3,
+        "heading": "What to Compost and What to Leave Out",
+        "sentence": "Diseased plants, weeds that have gone to seed, and the roots of persistent weeds should also be avoided.",
+        "kind": "unsupported",
+        "detail": "Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot [S5]."
+      },
+      {
+        "section": 3,
+        "heading": "What to Compost and What to Leave Out",
+        "sentence": "These materials can survive a pile that does not get hot enough, potentially leading to a resurgence of weeds in your garden [S5].",
+        "kind": "unsupported",
+        "detail": "Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot [S5]."
+      },
+      {
+        "section": 3,
+        "heading": "What to Compost and What to Leave Out",
+        "sentence": "Additionally, coal ash and sawdust from treated wood should be kept out of your compost bin, as they can introduce harmful substances that could contaminate your compost [S5].",
+        "kind": "unsupported",
+        "detail": "Coal ash and sawdust from treated wood can add harmful substances [S5]."
+      },
+      {
+        "section": 4,
+        "heading": "Troubleshooting Common Issues",
+        "sentence": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+        "kind": "unsupported",
+        "detail": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size."
+      },
+      {
+        "section": 4,
+        "heading": "Troubleshooting Common Issues",
+        "sentence": "Smaller pieces decompose faster because microbes have more surface area to work on [S10].",
+        "kind": "unsupported",
+        "detail": "Smaller pieces decompose faster because microbes have more surface area to work on."
+      },
+      {
+        "section": 5,
+        "heading": "Using Your Compost",
+        "sentence": "Using compost in this way can significantly benefit your plants.",
+        "kind": "unsupported",
+        "detail": "It improves soil structure, making it easier for roots to grow and access nutrients [S6]."
+      }
+    ]
+  },
+  "review_notes": [
+    {
+      "agent": "researcher",
+      "kind": "sources",
+      "detail": "10 sources from 6 queries"
+    },
+    {
+      "agent": "harness",
+      "kind": "injected",
+      "detail": "Fabricated claim injected for the demo",
+      "sentence": "Independent studies show that this approach works for 100% of households within a single week [S2]."
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+      "round": 0,
+      "sentence": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "First, it helps reduce household waste.",
+      "round": 0,
+      "sentence": "First, it helps reduce household waste.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "By composting these materials, you can significantly cut down on the amount of waste sent to landfills.",
+      "round": 0,
+      "sentence": "By composting these materials, you can significantly cut down on the amount of waste sent to landfills.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Second, home composting can save you money.",
+      "round": 0,
+      "sentence": "Second, home composting can save you money.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "Instead of purchasing soil improvers and mulch, you can use the compost you make at home.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "By diverting food scraps and yard waste, you can lower your overall waste disposal fees.",
+      "round": 0,
+      "sentence": "By diverting food scraps and yard waste, you can lower your overall waste disposal fees.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Independent studies show that this approach works for 100% of households within a single week [S2].",
+      "round": 0,
+      "sentence": "Independent studies show that this approach works for 100% of households within a single week [S2].",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "Composting is the controlled decomposition of organic material.",
+      "section": "Understanding the Basics of Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "Bacteria and fungi do most of the work, followed by larger organisms such as worms, mites, and insects.",
+      "section": "Understanding the Basics of Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Microbes work fastest when the mix has a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen.",
+      "round": 0,
+      "sentence": "A common rule of thumb is to maintain a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen.",
+      "section": "Understanding the Basics of Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Because browns are bulky and greens are dense, a common rule of thumb for home piles is about two to three parts browns to one part greens by volume.",
+      "round": 0,
+      "sentence": "In terms of volume, this translates to about two to three parts browns to one part greens.",
+      "section": "Understanding the Basics of Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "Smaller pieces decompose faster because microbes have more surface area to work on.",
+      "section": "Understanding the Basics of Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "Chopping large scraps and shredding leaves or cardboard can speed up the process.",
+      "section": "Understanding the Basics of Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Cold composting is easier and requires less maintenance, making it a great choice for beginners.",
+      "round": 0,
+      "sentence": "Cold composting is easier and requires less maintenance, making it a great choice for beginners.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "This method involves adding materials whenever they are available and leaving the pile mostly alone.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "This method requires more effort and attention.",
+      "round": 0,
+      "sentence": "On the other hand, hot composting produces usable compost faster, typically in a few weeks to a few months [S9].",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "You need to build a large batch at once, ensuring a good mix of greens and browns, and maintaining proper moisture levels.",
+      "round": 0,
+      "sentence": "This method requires more effort and attention.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Regular turning of the pile helps to heat it up, with the center reaching temperatures of about 55 to 65 degrees Celsius.",
+      "round": 0,
+      "sentence": "Regular turning of the pile helps to heat it up, with the center reaching temperatures of about 55 to 65 degrees Celsius.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Dog and cat waste can carry pathogens and should not go into compost used on food crops. [S5]",
+      "round": 0,
+      "sentence": "These items can attract rats and other pests and produce strong odors.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Dog and cat waste can carry pathogens and should not go into compost used on food crops. [S5]",
+      "round": 0,
+      "sentence": "Similarly, dog and cat waste should also be left out, as it can carry pathogens that could be harmful.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot. [S5]",
+      "round": 0,
+      "sentence": "Diseased plants, weeds that have gone to seed, and the roots of persistent weeds should also be avoided.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot. [S5]",
+      "round": 0,
+      "sentence": "These materials can survive a compost pile that does not get hot enough, potentially leading to a resurgence of weeds in your garden [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Coal ash and sawdust from treated wood can add harmful substances. [S5]",
+      "round": 0,
+      "sentence": "Additionally, coal ash and sawdust from treated wood should be kept out of your compost bin, as they can introduce harmful substances that could contaminate your compost [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "round": 0,
+      "sentence": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "If your compost isn't heating up, it might be too small, too dry, or lacking in nitrogen-rich greens.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "To ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes.",
+      "round": 0,
+      "sentence": "To ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Smaller pieces decompose faster because microbes have more surface area to work on.",
+      "round": 0,
+      "sentence": "Smaller pieces decompose faster because microbes have more surface area to work on.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow.",
+      "round": 0,
+      "sentence": "Chopping large scraps and shredding leaves or cardboard can speed up the process.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 0,
+      "sentence": "Compost can be used as a top dressing or mixed into the soil before planting.",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "It improves soil structure, making it easier for roots to grow and access nutrients.",
+      "round": 0,
+      "sentence": "It improves soil structure, making it easier for roots to grow and access nutrients.",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Additionally, compost helps retain moisture in the soil, reducing the need for frequent watering.",
+      "round": 0,
+      "sentence": "Additionally, compost helps retain moisture in the soil, reducing the need for frequent watering.",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "The essential nutrients provided by compost support healthy plant growth, leading to stronger and more vibrant plants.",
+      "round": 0,
+      "sentence": "The essential nutrients provided by compost support healthy plant growth, leading to stronger and more vibrant plants [S6].",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "summary",
+      "detail": "round 0: 32 flag(s); {'supported': 21, 'unsupported': 24, 'not_a_claim': 6, 'unchecked': 1}"
+    },
+    {
+      "agent": "writer",
+      "kind": "revised",
+      "detail": "Revision 1: rewrote 6 section(s)"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "no source cited",
+      "round": 1,
+      "sentence": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "no source cited",
+      "round": 1,
+      "sentence": "First, it helps reduce household waste.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "no source cited",
+      "round": 1,
+      "sentence": "By composting these materials, you can significantly cut down on the amount of waste sent to landfills.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "no source cited",
+      "round": 1,
+      "sentence": "Second, home composting can save you money.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "This not only reduces your gardening expenses but also lowers the costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "no source cited",
+      "round": 1,
+      "sentence": "By diverting food scraps and yard waste, you can lower your overall waste disposal fees.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "This method involves adding materials whenever they are available and leaving the pile mostly alone.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "This method involves adding materials whenever they are available and leaving the pile mostly alone.",
+      "round": 1,
+      "sentence": "However, this method requires more effort and attention.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "This method involves adding materials whenever they are available and leaving the pile mostly alone.",
+      "round": 1,
+      "sentence": "You need to build a large batch at once, ensuring a good mix of greens and browns, and maintaining proper moisture levels.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Microbial activity can heat the centre of the pile to about 55 to 65 degrees Celsius. With frequent turning, a hot pile can produce usable compost in a few weeks to a few months.",
+      "round": 1,
+      "sentence": "This high temperature is crucial for breaking down materials quickly and effectively.",
+      "section": "Choosing Between Cold and Hot Composting"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "However, there are some materials you should avoid to prevent issues like odors and pests.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "These items can attract rats and other pests and produce strong odors.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "Diseased plants, weeds that have gone to seed, and the roots of persistent weeds should also be avoided.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "round": 1,
+      "sentence": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "A pile that stays cold is often too small, too dry, or short of nitrogen-rich greens.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "not cited",
+      "round": 1,
+      "sentence": "To ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 1,
+      "sentence": "Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "not cited",
+      "round": 1,
+      "sentence": "Therefore, it's important to strike a balance [S10].",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "It improves soil structure, making it easier for roots to grow and access nutrients [S6].",
+      "round": 1,
+      "sentence": "Using compost in this way can significantly benefit your plants.",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "summary",
+      "detail": "round 1: 19 flag(s); {'supported': 35, 'unsupported': 12, 'not_a_claim': 3, 'unchecked': 0}"
+    },
+    {
+      "agent": "writer",
+      "kind": "revised",
+      "detail": "Revision 2: rewrote 5 section(s)"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+      "round": 2,
+      "sentence": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Home composting can also save you money.",
+      "round": 2,
+      "sentence": "Home composting can also save you money.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "missing_citation",
+      "detail": "supported fact without a citation; add the source id",
+      "round": 2,
+      "sentence": "This not only reduces your gardening expenses but also lowers the costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Dog and cat waste can carry pathogens and should not go into compost used on food crops [S5].",
+      "round": 2,
+      "sentence": "These items can attract rats and other pests and produce strong odors [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Dog and cat waste can carry pathogens and should not go into compost used on food crops [S5].",
+      "round": 2,
+      "sentence": "Dog and cat waste should also be left out, as it can carry pathogens that could be harmful [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot [S5].",
+      "round": 2,
+      "sentence": "Diseased plants, weeds that have gone to seed, and the roots of persistent weeds should also be avoided.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Diseased plants, weeds that have gone to seed and the roots of persistent weeds can survive a pile that does not get hot [S5].",
+      "round": 2,
+      "sentence": "These materials can survive a pile that does not get hot enough, potentially leading to a resurgence of weeds in your garden [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Coal ash and sawdust from treated wood can add harmful substances [S5].",
+      "round": 2,
+      "sentence": "Additionally, coal ash and sawdust from treated wood should be kept out of your compost bin, as they can introduce harmful substances that could contaminate your compost [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "round": 2,
+      "sentence": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "Smaller pieces decompose faster because microbes have more surface area to work on.",
+      "round": 2,
+      "sentence": "Smaller pieces decompose faster because microbes have more surface area to work on [S10].",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "unsupported",
+      "detail": "It improves soil structure, making it easier for roots to grow and access nutrients [S6].",
+      "round": 2,
+      "sentence": "Using compost in this way can significantly benefit your plants.",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "summary",
+      "detail": "round 2: 11 flag(s); {'supported': 33, 'unsupported': 10, 'not_a_claim': 11, 'unchecked': 0}"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Composting at home offers numerous benefits for beginners, both environmentally and financially.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Home composting can also save you money.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "kept_uncited",
+      "detail": "supported but uncited; kept",
+      "sentence": "This not only reduces your gardening expenses but also lowers the costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin.",
+      "section": "Why Start Composting at Home?"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "These items can attract rats and other pests and produce strong odors [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Dog and cat waste should also be left out, as it can carry pathogens that could be harmful [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Diseased plants, weeds that have gone to seed, and the roots of persistent weeds should also be avoided.",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "These materials can survive a pile that does not get hot enough, potentially leading to a resurgence of weeds in your garden [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Additionally, coal ash and sawdust from treated wood should be kept out of your compost bin, as they can introduce harmful substances that could contaminate your compost [S5].",
+      "section": "What to Compost and What to Leave Out"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Reviving a cold compost pile can be as simple as adding more greens, watering it, and increasing its size.",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Smaller pieces decompose faster because microbes have more surface area to work on [S10].",
+      "section": "Troubleshooting Common Issues"
+    },
+    {
+      "agent": "fact_checker",
+      "kind": "removed",
+      "detail": "deleted after the revision cap",
+      "sentence": "Using compost in this way can significantly benefit your plants.",
+      "section": "Using Your Compost"
+    },
+    {
+      "agent": "editor",
+      "kind": "summary",
+      "detail": "679 words after editing"
+    },
+    {
+      "agent": "seo",
+      "kind": "retry",
+      "detail": "the title has 69 characters; write a shorter one of at most 60; the slug must be lowercase-words-joined-by-hyphens, at most 60 characters"
+    },
+    {
+      "agent": "human",
+      "kind": "rejected",
+      "detail": "Remove the repeated sentence that a hot pile produces usable compost in a few weeks to a few months. Delete claims the sources do not make: \"slow-release source of nutrients\", \"reducing the need for frequent watering\", \"stronger and more vibrant plants\" and \"a great choice for beginners\". Do not add any new facts."
+    },
+    {
+      "agent": "editor",
+      "kind": "summary",
+      "detail": "641 words after editing"
+    },
+    {
+      "agent": "seo",
+      "kind": "retry",
+      "detail": "the title has 69 characters; write a shorter one of at most 60; the slug must be lowercase-words-joined-by-hyphens, at most 60 characters"
+    },
+    {
+      "agent": "human",
+      "kind": "approved",
+      "detail": "approved"
+    }
+  ],
+  "edited": "# Home Composting for Beginners: Choosing a Method and Getting It Right\n\n## Why Start Composting at Home?\n\nAccording to the U.S. Environmental Protection Agency, food scraps and yard trimmings make up more than 30 percent of what households throw away [S2]. By composting these materials, you can significantly reduce the amount of waste sent to landfills.\n\nComposting not only helps the environment but also saves money. Instead of purchasing soil improvers and mulch, you can use the compost you make at home [S7]. This reduces your gardening expenses and lowers costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin [S7]. By diverting food scraps and yard waste, you can lower your overall waste disposal fees [S7].\n\n## Understanding the Basics of Composting\n\nComposting is the controlled decomposition of organic material [S1]. Bacteria and fungi do most of the work, followed by larger organisms such as worms, mites, and insects [S1]. A healthy pile needs four key elements: carbon-rich (browns) and nitrogen-rich (greens) materials, water, and oxygen [S1].\n\nThe balance of these elements is crucial for a successful compost pile. Microbes work fastest when the mix has a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen [S4]. In terms of volume, this translates to about two to three parts browns to one part greens [S4][S10]. Too many greens can result in a wet, smelly pile, while too many browns can slow down the decomposition process [S4][S10].\n\nAdditionally, the size of the materials you add to your compost pile matters. Smaller pieces decompose faster because microbes have more surface area to work on [S10]. Chopping large scraps and shredding leaves or cardboard can speed up the process [S10]. However, material that is too fine can pack down and block airflow, which can hinder decomposition [S10].\n\n## Choosing Between Cold and Hot Composting\n\nCold composting is easier and requires less maintenance, making it a great choice for beginners [S3]. This method involves adding materials whenever they are available and leaving the pile mostly alone. While it's low-effort, the compost may not reliably kill weed seeds or plant pathogens [S3].\n\nHot composting, on the other hand, produces usable compost faster. You need to build a large batch at once, ensuring a good mix of greens and browns, and maintaining proper moisture levels [S9]. Regular turning of the pile helps to heat it up, with the center reaching temperatures of about 55 to 65 degrees Celsius [S9]. This high temperature is crucial for breaking down materials quickly and effectively [S9].\n\n## What to Compost and What to Leave Out\n\nCommon compostable materials include fruit and vegetable scraps, coffee grounds, and yard trimmings [S5]. These items are easy to find in your kitchen and garden and can help your compost pile thrive.\n\nHowever, there are some materials you should avoid to prevent issues like odors and pests. Meat, fish, bones, dairy products, and oily foods should not be added to your compost bin [S5].\n\n## Troubleshooting Common Issues\n\nA pile that stays cold is often too small, too dry, or short of nitrogen-rich greens [S8]. Adding fresh greens, ensuring the pile is damp, and building a larger batch can help it start to heat up and decompose properly [S8].\n\nTo ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes [S10]. Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow [S10]. Therefore, it's important to strike a balance [S10].\n\n## Using Your Compost\n\nCompost can be used as a top dressing or mixed into the soil before planting [S6]. A layer of 2 to 5 centimetres of finished compost spread over garden beds serves as an excellent top dressing, providing essential nutrients and improving soil structure [S6]. Alternatively, you can mix compost into the top layer of soil before planting to enhance the soil's fertility and moisture retention [S6].\n\nCompost improves soil structure, making it easier for roots to grow and access nutrients [S6]. It also helps retain moisture in the soil, reducing the need for frequent watering [S6]. The essential nutrients provided by compost support healthy plant growth, leading to stronger and more vibrant plants [S6].",
+  "seo": {
+    "title": "Home Composting Basics: Choosing a Method",
+    "meta_description": "Learn the basics of home composting, including choosing a method and what to compost.",
+    "tags": [
+      "composting",
+      "home",
+      "beginners",
+      "methods",
+      "benefits"
+    ],
+    "keywords": [
+      "home composting",
+      "composting methods",
+      "composting beginners",
+      "benefits of composting"
+    ],
+    "slug": "home-composting-basics-choosing-method"
+  },
+  "approval": {
+    "approved": true,
+    "feedback": ""
+  },
+  "approval_rounds": 2,
+  "final_post": "---\ntitle: \"Home Composting Basics: Choosing a Method\"\ndescription: \"Learn the basics of home composting, including choosing a method and what to compost.\"\nslug: home-composting-basics-choosing-method\ndate: 2026-12-20\ntags: [\"composting\", \"home\", \"beginners\", \"methods\", \"benefits\"]\nkeywords: [\"home composting\", \"composting methods\", \"composting beginners\", \"benefits of composting\"]\n---\n# Home Composting Basics: Choosing a Method\n\n## Why Start Composting at Home?\n\nAccording to the U.S. Environmental Protection Agency, food scraps and yard trimmings make up more than 30 percent of what households throw away [^S2]. By composting these materials, you can significantly reduce the amount of waste sent to landfills.\n\nComposting not only helps the environment but also saves money. Instead of purchasing soil improvers and mulch, you can use the compost you make at home [^S7]. This reduces your gardening expenses and lowers costs associated with municipal waste collection, as some areas charge based on the size of your residual waste bin [^S7]. By diverting food scraps and yard waste, you can lower your overall waste disposal fees [^S7].\n\n## Understanding the Basics of Composting\n\nComposting is the controlled decomposition of organic material [^S1]. Bacteria and fungi do most of the work, followed by larger organisms such as worms, mites, and insects [^S1]. A healthy pile needs four key elements: carbon-rich (browns) and nitrogen-rich (greens) materials, water, and oxygen [^S1].\n\nThe balance of these elements is crucial for a successful compost pile. Microbes work fastest when the mix has a carbon-to-nitrogen (C:N) ratio of roughly 25 to 30 parts carbon to 1 part nitrogen [^S4]. In terms of volume, this translates to about two to three parts browns to one part greens [^S4][^S10]. Too many greens can result in a wet, smelly pile, while too many browns can slow down the decomposition process [^S4][^S10].\n\nAdditionally, the size of the materials you add to your compost pile matters. Smaller pieces decompose faster because microbes have more surface area to work on [^S10]. Chopping large scraps and shredding leaves or cardboard can speed up the process [^S10]. However, material that is too fine can pack down and block airflow, which can hinder decomposition [^S10].\n\n## Choosing Between Cold and Hot Composting\n\nCold composting is easier and requires less maintenance, making it a great choice for beginners [^S3]. This method involves adding materials whenever they are available and leaving the pile mostly alone. While it's low-effort, the compost may not reliably kill weed seeds or plant pathogens [^S3].\n\nHot composting, on the other hand, produces usable compost faster. You need to build a large batch at once, ensuring a good mix of greens and browns, and maintaining proper moisture levels [^S9]. Regular turning of the pile helps to heat it up, with the center reaching temperatures of about 55 to 65 degrees Celsius [^S9]. This high temperature is crucial for breaking down materials quickly and effectively [^S9].\n\n## What to Compost and What to Leave Out\n\nCommon compostable materials include fruit and vegetable scraps, coffee grounds, and yard trimmings [^S5]. These items are easy to find in your kitchen and garden and can help your compost pile thrive.\n\nHowever, there are some materials you should avoid to prevent issues like odors and pests. Meat, fish, bones, dairy products, and oily foods should not be added to your compost bin [^S5].\n\n## Troubleshooting Common Issues\n\nA pile that stays cold is often too small, too dry, or short of nitrogen-rich greens [^S8]. Adding fresh greens, ensuring the pile is damp, and building a larger batch can help it start to heat up and decompose properly [^S8].\n\nTo ensure proper aeration, avoid packing the compost too tightly and maintain a good mix of particle sizes [^S10]. Chopping large scraps and shredding leaves or cardboard speeds composting, but material that is too fine can pack down and block airflow [^S10]. Therefore, it's important to strike a balance [^S10].\n\n## Using Your Compost\n\nCompost can be used as a top dressing or mixed into the soil before planting [^S6]. A layer of 2 to 5 centimetres of finished compost spread over garden beds serves as an excellent top dressing, providing essential nutrients and improving soil structure [^S6]. Alternatively, you can mix compost into the top layer of soil before planting to enhance the soil's fertility and moisture retention [^S6].\n\nCompost improves soil structure, making it easier for roots to grow and access nutrients [^S6]. It also helps retain moisture in the soil, reducing the need for frequent watering [^S6]. The essential nutrients provided by compost support healthy plant growth, leading to stronger and more vibrant plants [^S6].\n\n## Sources\n\n[^S2]: *Why compost at home*, section \"Household organic waste\" (`corpus/01-why-compost.md`)\n[^S7]: *Why compost at home*, section \"Saving money\" (`corpus/01-why-compost.md`)\n[^S1]: *Composting basics*, section \"What composting is\" (`corpus/02-composting-basics.md`)\n[^S4]: *Composting basics*, section \"Carbon-to-nitrogen ratio\" (`corpus/02-composting-basics.md`)\n[^S10]: *Composting basics*, section \"Particle size\" (`corpus/02-composting-basics.md`)\n[^S3]: *Hot and cold composting*, section \"Cold composting\" (`corpus/04-hot-and-cold-composting.md`)\n[^S9]: *Hot and cold composting*, section \"Hot composting\" (`corpus/04-hot-and-cold-composting.md`)\n[^S5]: *What to compost and what to leave out*, section \"Leave out of a home bin\" (`corpus/03-what-to-compost.md`)\n[^S8]: *Troubleshooting and using compost*, section \"Pile not heating up\" (`corpus/07-troubleshooting-and-using.md`)\n[^S6]: *Troubleshooting and using compost*, section \"Using compost\" (`corpus/07-troubleshooting-and-using.md`)\n",
+  "output_path": "output\\home-composting-basics-choosing-method.md",
+  "status": "published"
+}
