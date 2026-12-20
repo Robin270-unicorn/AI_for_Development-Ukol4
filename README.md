@@ -185,7 +185,7 @@ With `LANGSMITH_TRACING=true`, LangSmith shows for every run:
 | Pipeline code | [`content_studio/`](content_studio/), [`studio.py`](studio.py) |
 | Agent prompts | [`prompts/`](prompts/) |
 | RAG corpus | [`corpus/`](corpus/) |
-| Example post + trace | [`examples/run-2-submitted/`](examples/run-2-submitted/): the published post, `run.json`, `state.json`; LangSmith links in [`examples/README.md`](examples/README.md); screenshots in [`examples/screenshots/`](examples/screenshots/) |
+| Example post + trace | [`examples/run-2-submitted/`](examples/run-2-submitted/): the published post, `run.json`, `state.json`; public LangSmith links in [`examples/README.md`](examples/README.md) ([whole thread](https://aws.smith.langchain.com/public/b78bfeb6-8e29-47cb-a540-1206e3c5c466/t)); screenshots in [`examples/screenshots/`](examples/screenshots/) |
 | Tests | [`tests/`](tests/) |
 
 GitHub repository: [Robin270-unicorn/AI_for_Development-Ukol4](https://github.com/Robin270-unicorn/AI_for_Development-Ukol4).
