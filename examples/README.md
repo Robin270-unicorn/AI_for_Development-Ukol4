@@ -26,6 +26,37 @@ The links open only for members of the LangSmith workspace. To let a reviewer
 open them, share the traces in LangSmith; otherwise rely on the screenshots in
 [`screenshots/`](screenshots/).
 
+### Why two of the traces show an error
+
+In the LangSmith trace list, traces 1 and 2 are marked red with
+`GeneratorExit()`. Trace 3 is green. This is not a failure of the pipeline.
+
+- Each of traces 1 and 2 ends where the graph pauses at the human gate
+  (`interrupt()` in `human_approval`). When `studio.py` sees the
+  `__interrupt__` event, it leaves the `app.stream(...)` loop early to ask the
+  reviewer.
+- Leaving the loop closes the stream generator before LangGraph finishes it,
+  and LangSmith records that as `GeneratorExit`.
+- The graph state is saved by the checkpointer before the pause, and the next
+  trace resumes from it. All agents in traces 1 and 2 completed successfully,
+  as the child runs and the published post show.
+- Trace 3 ends with `publish` and no pause, so its stream runs to the end and
+  the trace is green.
+
+The latencies match the timeline below: 30.28 min for trace 1 (the SEO agent
+finished at 1 817 s) and 2.75 min for trace 2. Run 1 shows the same pattern:
+its first trace (24.73 min) is red and its second is green.
+
+The fix is to keep reading the stream until it ends and only remember the
+interrupt payload, instead of returning from the loop.
+
+### Sharing a trace
+
+In LangSmith, open the trace, click **Share** in the top-right corner of the
+trace view, and copy the public link (`…/public/<id>/r`). Anyone with the link
+can then open the trace read-only, without an account. Sharing can be turned
+off again in the same place.
+
 Timeline (seconds from start):
 
 | t | node | result |
